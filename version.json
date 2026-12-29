@@ -1,6 +1,9 @@
 {
-  "versionName": "1.10.0",
-  "versionCode": 11000,
-  "notes": "\n### 추가\n- 같은 소식 묶기: 여러 언론사가 같은 사건을 다룬 기사를 하나로 묶고 \"같은 소식 외 N건\" 표시\n  - 제목의 단어 겹침으로 판단(머리말 [속보]·[단독]·(종합), 언론사 꼬리 제외), 휴대폰 AI 모델이 있으면 뜻 유사도도 함께 사용\n  - 36시간 이상 떨어진 기사는 묶지 않음, 대표 기사는 목록 순서(선호·최신) 앞쪽\n  - 기사 ⋮ 메뉴 \"같은 소식 다른 기사 N건 보기\"에서 다른 언론사 기사 열기\n  - 설정 → 같은 소식 묶기 (켜기/끄기)\n- 새 버전 휴대폰 알림\n  - 앱이 꺼져 있어도 1시간마다 확인해서 새 버전이면 알림 (버전마다 한 번), 누르면 Releases 페이지\n  - 앱을 켜거나 화면으로 돌아올 때마다 확인 (예전: 6시간에 한 번)\n  - Android 13 이상은 처음 한 번 알림 권한을 물음",
-  "url": "https://github.com/earlln/EarllnNews/releases/tag/v1.10.0"
+  "versionName": "1.11.0",
+  "versionCode": 11100,
+  "notes": "\n### 추가\n- 앱 안에서 바로 업데이트: 새 버전 안내 창의 \"지금 받기\"나 새 버전 알림을 누르면 앱이 APK 를 바로 내려받아(알림 창에 진행률) 설치 화면을 엶\n  - 받은 파일은 SHA-256 으로 확인, 휴대폰은 같은 서명 키의 APK 만 업데이트로 설치\n  - 처음 한 번 \"이 출처 허용(이 앱에서 설치 허용)\"을 켜야 함 → 켜고 돌아오면 바로 설치 화면\n  - 설치 파일은 공개 저장소 earlln/EarllnNews-version 의 릴리즈에서 받음 (소스 코드는 계속 비공개, 최근 3개 버전만 보관)",
+  "url": "https://github.com/earlln/EarllnNews/releases/tag/v1.11.0",
+  "apkUrl": "https://github.com/earlln/EarllnNews-version/releases/download/v1.11.0/EarllnNews-v1.11.0.apk",
+  "apkSha256": "9e1262d3a266d25ed6c0d67e58b850d975a06f15b28367fbfe0b063f5147bec5",
+  "apkSize": 79275503
 }
